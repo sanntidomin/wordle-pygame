@@ -1,0 +1,84 @@
+# Wordle en Python con Pygame
+
+Este es un clon del clásico **Wordle**, desarrollado completamente en **Python** utilizando **Pygame**.  
+El juego permite elegir palabras de **4, 5 y 6 letras**, cambiar ajustes desde un menú gráfico y validar que la palabra ingresada exista en la lista correspondiente.
+
+---
+
+## 🎮 Características
+
+- Interfaz totalmente gráfica con Pygame  
+- Menú principal con:
+  - **Jugar**
+  - **Ajustes**
+  - **Salir**
+- Ajustes:
+  - Selección de longitud de palabra 
+  - Botón "Volver"
+  - La opción elegida queda resaltada
+- Listas de palabras ampliadas y validadas
+- Colores estilo Wordle:
+  - **Verde** → letra correcta en posición correcta  
+  - **Amarillo** → letra correcta en posición incorrecta  
+  - **Gris** → la letra no aparece en la palabra
+- Mensaje visual si la palabra no existe en la lista
+
+
+
+## 📁 Estructura del proyecto
+```
+wordle/
+│── src/
+│ ├── main.py
+│ ├── menu.py
+│ ├── settings.py
+│ ├── game.py
+│ ├── word_loader.py
+│ ├── validation.py
+│ ├── words/
+│ │ ├── words_4.txt
+│ │ ├── words_5.txt
+│ │ ├── words_6.txt
+│
+│── .gitignore
+│── README.md
+│── LICENSE
+````
+
+
+---
+
+## ▶️ Ejecutar el juego
+
+Desde la **carpeta raíz** del proyecto:
+
+````
+python -m src.main 
+````
+
+En Linux/Mac también puede funcionar:
+
+````
+python3 -m src.main
+````
+## 🛠 Requisitos
+
+Python 3.10+
+
+Pygame
+
+Instalación:
+````
+pip install pygame
+````
+
+
+## 📜 Licencia 
+
+Este proyecto se distribuye bajo licencia MIT.
+Ver el archivo LICENSE para más información.
+
+
+## ✨ Autor
+
+Proyecto creado por Santiago Domínguez.
